@@ -15,6 +15,10 @@ web local sin usar consola:
 - **Fotogramas** en los tiempos que indiques
 - **Manifest** `manifest.json` con tamaños y SHA-256 de cada archivo
 
+![Interfaz web local de fb-descargar: conectividad, trabajo completado al 100 % con estado, ruta destino y biblioteca](docs/captura-oficial.png)
+
+*Imagen oficial de la interfaz local en funcionamiento.*
+
 ## Interfaz web (sin consola)
 
 La interfaz muestra en vivo, refrescando cada segundo:
