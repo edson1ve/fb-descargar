@@ -86,3 +86,9 @@ Salida por defecto: `~/descargas-facebook/<titulo>-<id>/`
 MIT — uso libre y público. Ver [LICENSE](LICENSE).
 
 *Herramienta generada por Muse.*
+
+## Sitio web oficial
+
+Este proyecto forma parte del ecosistema de Cripto Inversiones. El sitio
+oficial de proyectos es
+[proyectos.criptoinversiones.net](https://proyectos.criptoinversiones.net/).
