@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+web.log
+descargas-facebook/
+trabajos.json
+urls-pendientes.txt
+cookies.txt
